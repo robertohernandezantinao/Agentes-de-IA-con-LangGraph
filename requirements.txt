@@ -1,0 +1,22 @@
+# ==========================================
+# Agentes de IA con LangGraph
+# Dependencias principales
+# ==========================================
+
+# LangChain
+langchain>=1.0.0
+langgraph>=0.6.0
+
+# Gemini
+langchain-google-genai>=3.0.0
+google-generativeai>=0.8.5
+
+# Herramientas
+langchain-tavily>=0.2.11
+arxiv>=4.0.0
+
+# Variables de entorno
+python-dotenv>=1.1.0
+
+# Interfaz gráfica
+gradio>=5.40.0
